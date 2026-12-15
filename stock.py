@@ -1,7 +1,7 @@
 
 class Stock:
-    def __init__(self):
-        self.ticker: str = ""
+    def __init__(self, ticker):
+        self.ticker: str = ticker
 
     def current_price(self):
         pass
